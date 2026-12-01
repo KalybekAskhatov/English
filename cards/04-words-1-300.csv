@@ -1,0 +1,59 @@
+#separator:Semicolon
+#html:false
+#columns:Front;Back;Tags
+#tags column:3
+at — The meeting is at 10.;в (о времени и месте), у — Встреча в 10.;english word ngsl-1-300
+from — I'm from Bishkek.;из, от — Я из Бишкека.;english word ngsl-1-300 test-wrong
+by — Fix it by Friday.;к (сроку), через, кем-то — Исправь к пятнице.;english word ngsl-1-300
+would — I would like to join your team.;бы — Я бы хотел присоединиться к вашей команде.;english word ngsl-1-300
+which — Which framework do you use?;который, какой (из) — Какой фреймворк вы используете?;english word ngsl-1-300
+into — Put the logic into a service.;в (внутрь, движение) — Вынеси логику в сервис.;english word ngsl-1-300
+even — It works even on old phones.;даже — Это работает даже на старых телефонах.;english word ngsl-1-300
+may — It may take two days.;может (возможно), можно — Это может занять два дня.;english word ngsl-1-300
+such — We had such a bug last year.;такой — У нас был такой баг в прошлом году.;english word ngsl-1-300
+through — Let me walk you through the code.;через, по (от начала до конца) — Давайте я проведу вас по коду.;english word ngsl-1-300
+still — The bug is still there.;всё ещё — Баг всё ещё есть.;english word ngsl-1-300 test-wrong
+own — I built my own library.;собственный, свой — Я написал собственную библиотеку.;english word ngsl-1-300 test-wrong
+ask — Can I ask a question?;спрашивать, просить — Можно задать вопрос?;english word ngsl-1-300 test-wrong
+put — Put it in the config.;класть, положить — Положи это в конфиг.;english word ngsl-1-300
+become — I became a team lead last year.;становиться — Я стал тимлидом в прошлом году.;english word ngsl-1-300
+country — Our users are from five countries.;страна — Наши пользователи из пяти стран.;english word ngsl-1-300 test-wrong
+each — Each component has its own test.;каждый (по отдельности) — У каждого компонента свой тест.;english word ngsl-1-300
+might — It might be a cache problem.;может быть (меньше уверенности, чем may) — Возможно, это проблема с кэшем.;english word ngsl-1-300 test-wrong
+must — Tests must pass before merge.;должен (обязательно) — Тесты должны пройти до мерджа.;english word ngsl-1-300
+include — The price includes support.;включать — Цена включает поддержку.;english word ngsl-1-300
+seem — It seems to work now.;казаться — Кажется, теперь работает.;english word ngsl-1-300
+let — Let me check.;позволять, давай(те) — Дайте я проверю.;english word ngsl-1-300
+kind — What kind of app is it?;вид, тип (а также добрый) — Что это за приложение?;english word ngsl-1-300 test-wrong
+keep — Keep the component small.;держать, сохранять, продолжать — Держи компонент маленьким.;english word ngsl-1-300 test-wrong
+during — It broke during the release.;во время — Это сломалось во время релиза.;english word ngsl-1-300
+set — Set the timeout to 5 seconds.;устанавливать, задавать — Поставь таймаут 5 секунд.;english word ngsl-1-300
+since — I've worked here since 2021.;с (какого-то времени), так как — Я работаю здесь с 2021 года.;english word ngsl-1-300
+turn — Turn off the feature flag.;поворачивать, включать/выключать (on/off), очередь — Выключи фиче-флаг.;english word ngsl-1-300 test-wrong
+few — A few users reported it.;мало, немного (a few — несколько) — Несколько пользователей сообщили об этом.;english word ngsl-1-300
+bring — Bring your laptop to the meeting.;приносить — Принеси ноутбук на встречу.;english word ngsl-1-300
+however — It's fast. However, it's hard to test.;однако — Это быстро. Однако это сложно тестировать.;english word ngsl-1-300
+provide — The API provides user data.;предоставлять — API предоставляет данные пользователя.;english word ngsl-1-300
+large — It's a large project.;большой, крупный — Это большой проект.;english word ngsl-1-300 test-wrong
+market — The product is new on the market.;рынок — Продукт новый на рынке.;english word ngsl-1-300 test-wrong
+hold — Hold on, let me check.;держать (hold on — подожди) — Подожди, я проверю.;english word ngsl-1-300
+against — I'm against this approach.;против — Я против этого подхода.;english word ngsl-1-300
+though — It's slow, though it works.;хотя — Это медленно, хотя и работает.;english word ngsl-1-300
+increase — We increased the speed by 30%.;увеличивать, рост — Мы увеличили скорость на 30%.;english word ngsl-1-300
+away — He's away this week.;прочь, отсутствует — Его нет на этой неделе.;english word ngsl-1-300
+lead — I lead the frontend team.;вести, руководить — Я руковожу фронтенд-командой.;english word ngsl-1-300
+until — Wait until the build finishes.;до тех пор пока, до — Подожди, пока закончится сборка.;english word ngsl-1-300 test-wrong
+spend — I spent two days on this bug.;тратить (время, деньги) — Я потратил два дня на этот баг.;english word ngsl-1-300
+once — Run it once a day.;один раз, однажды, как только — Запускай раз в день.;english word ngsl-1-300 test-wrong
+able — I was able to fix it.;способный (be able to — смочь) — Я смог это исправить.;english word ngsl-1-300
+whether — I'm not sure whether it works.;ли — Я не уверен, работает ли это.;english word ngsl-1-300
+quite — It's quite simple.;довольно, вполне — Это довольно просто.;english word ngsl-1-300 test-wrong
+although — Although it's old, it works.;хотя — Хотя это старое, оно работает.;english word ngsl-1-300
+term — In terms of speed, it's better.;срок, термин (in terms of — с точки зрения) — С точки зрения скорости это лучше.;english word ngsl-1-300
+least — At least it compiles.;наименьший (at least — по крайней мере) — По крайней мере, это компилируется.;english word ngsl-1-300
+within — Reply within an hour.;в пределах, в течение — Ответь в течение часа.;english word ngsl-1-300
+often — I often review pull requests.;часто — Я часто смотрю пул-реквесты.;english word ngsl-1-300
+rather — I'd rather use signals.;скорее, довольно (would rather — предпочёл бы) — Я бы лучше использовал сигналы.;english word ngsl-1-300
+view — In my view, it's too complex.;вид, взгляд, мнение, представление — По-моему, это слишком сложно.;english word ngsl-1-300
+consider — Let's consider another option.;рассматривать, учитывать — Давайте рассмотрим другой вариант.;english word ngsl-1-300
+parent — It's a parent component.;родитель — Это родительский компонент.;english word ngsl-1-300 test-wrong
