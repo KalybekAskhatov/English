@@ -1,0 +1,236 @@
+#separator:Semicolon
+#html:false
+#columns:Front;Back;Tags
+#tags column:3
+claim — He claims it's a backend bug.;утверждать, заявка — Он утверждает, что это баг бэкенда.;english word ngsl-501-1000
+improve — I improved the load time.;улучшать — Я улучшил время загрузки.;english word ngsl-501-1000
+regard — With regard to the deadline, we're fine.;отношение (with regard to — что касается) — Что касается срока, у нас всё в порядке.;english word ngsl-501-1000
+act — The service acts as a cache.;действовать, поступок — Сервис действует как кэш.;english word ngsl-501-1000
+range — Pick a date range.;диапазон — Выбери диапазон дат.;english word ngsl-501-1000 test-wrong
+quality — Code quality matters.;качество — Качество кода важно.;english word ngsl-501-1000
+round — This is the second round of interviews.;раунд, круглый — Это второй раунд собеседований.;english word ngsl-501-1000
+opportunity — It's a great opportunity.;возможность — Это отличная возможность.;english word ngsl-501-1000
+accord — According to the docs, it's deprecated.;согласие (according to — согласно) — Согласно документации, это устарело.;english word ngsl-501-1000
+therefore — It's cached, therefore it's fast.;поэтому — Это закэшировано, поэтому быстро.;english word ngsl-501-1000
+fund — The project has no funds.;фонд, финансировать — У проекта нет денег.;english word ngsl-501-1000
+rest — I'll do the rest tomorrow.;остальное, отдых — Остальное сделаю завтра.;english word ngsl-501-1000
+measure — We measure page speed.;измерять, мера — Мы измеряем скорость страницы.;english word ngsl-501-1000
+serve — Nginx serves static files.;обслуживать, отдавать, подавать — Nginx отдаёт статические файлы.;english word ngsl-501-1000 test-wrong
+likely — It's likely a race condition.;вероятно, вероятный — Вероятно, это состояние гонки.;english word ngsl-501-1000 test-wrong
+certainly — I can certainly help.;конечно, несомненно — Я, конечно, могу помочь.;english word ngsl-501-1000
+field — This field is required.;поле, область — Это поле обязательно.;english word ngsl-501-1000
+benefit — What's the benefit of signals?;польза, преимущество — В чём польза сигналов?;english word ngsl-501-1000
+stage — We're at an early stage.;этап, стадия, сцена — Мы на раннем этапе.;english word ngsl-501-1000 test-wrong
+instead — Use a pipe instead.;вместо этого — Используй вместо этого пайп.;english word ngsl-501-1000
+realize — I realized the bug was in the cache.;осознать, понять — Я понял, что баг был в кэше.;english word ngsl-501-1000 test-wrong
+performance — We improved performance.;производительность, результат работы — Мы улучшили производительность.;english word ngsl-501-1000
+society — Technology changes society.;общество — Технологии меняют общество.;english word ngsl-501-1000
+mention — You mentioned a problem.;упоминать — Ты упомянул проблему.;english word ngsl-501-1000
+common — It's a common mistake.;частый, общий — Это частая ошибка.;english word ngsl-501-1000
+demand — There's high demand for Angular developers.;спрос, требовать — На Angular-разработчиков большой спрос.;english word ngsl-501-1000
+material — I'll share the materials after the call.;материал — Пришлю материалы после созвона.;english word ngsl-501-1000
+due — The task is due on Friday.;к сроку (due to — из-за) — Задачу нужно сдать в пятницу.;english word ngsl-501-1000
+effort — It takes a lot of effort.;усилие — Это требует много усилий.;english word ngsl-501-1000
+attention — Pay attention to errors in the console.;внимание — Обрати внимание на ошибки в консоли.;english word ngsl-501-1000
+upon — Upon login, the user sees a dashboard.;по, при (книжное on) — При входе пользователь видит дашборд.;english word ngsl-501-1000
+pick — Pick a time for the call.;выбирать (pick up — взять) — Выбери время для созвона.;english word ngsl-501-1000
+reduce — We reduced the bundle size.;уменьшать — Мы уменьшили размер бандла.;english word ngsl-501-1000
+personal — It's my personal project.;личный — Это мой личный проект.;english word ngsl-501-1000 test-wrong
+ground — Let's start from the ground up.;земля, основание — Давайте начнём с нуля.;english word ngsl-501-1000
+arrive — The data arrives with a delay.;прибывать, приходить — Данные приходят с задержкой.;english word ngsl-501-1000
+patient — Please be patient.;терпеливый, пациент — Пожалуйста, наберись терпения.;english word ngsl-501-1000
+century — The 21st century.;век — Двадцать первый век.;english word ngsl-501-1000
+evidence — Do you have evidence of the bug?;доказательство — У тебя есть подтверждение бага?;english word ngsl-501-1000
+exist — This endpoint doesn't exist.;существовать — Такого эндпоинта не существует.;english word ngsl-501-1000
+similar — I had a similar problem.;похожий — У меня была похожая проблема.;english word ngsl-501-1000
+former — My former company used React.;бывший, прежний — Моя бывшая компания использовала React.;english word ngsl-501-1000
+particularly — I'm particularly interested in performance.;особенно — Меня особенно интересует производительность.;english word ngsl-501-1000
+prepare — I prepared a demo.;готовить — Я подготовил демо.;english word ngsl-501-1000
+suppose — I suppose it's fine.;полагать (be supposed to — должен) — Полагаю, всё нормально.;english word ngsl-501-1000
+apply — I applied for this job.;подавать заявку, применять — Я откликнулся на эту вакансию.;english word ngsl-501-1000 test-wrong
+compare — Let's compare the two options.;сравнивать — Давайте сравним два варианта.;english word ngsl-501-1000
+court — The case went to court.;суд, корт — Дело дошло до суда.;english word ngsl-501-1000
+knowledge — I have good knowledge of TypeScript.;знание — Я хорошо знаю TypeScript.;english word ngsl-501-1000
+source — Check the source code.;источник — Посмотри исходный код.;english word ngsl-501-1000
+simply — Simply restart the server.;просто — Просто перезапусти сервер.;english word ngsl-501-1000
+firm — It's a small IT firm.;фирма, твёрдый — Это маленькая IT-фирма.;english word ngsl-501-1000
+cell — Click on a table cell.;ячейка, клетка — Нажми на ячейку таблицы.;english word ngsl-501-1000
+foreign — I work with a foreign team.;иностранный — Я работаю с иностранной командой.;english word ngsl-501-1000
+feature — I built a new feature.;фича, функция, особенность — Я сделал новую фичу.;english word ngsl-501-1000 test-wrong
+factor — Speed is a key factor.;фактор — Скорость — ключевой фактор.;english word ngsl-501-1000
+recently — I recently moved to signals.;недавно — Я недавно перешёл на сигналы.;english word ngsl-501-1000
+affect — The change affects all users.;влиять — Изменение влияет на всех пользователей.;english word ngsl-501-1000
+drop — Users drop off on this page.;падать, бросать, уходить — Пользователи уходят на этой странице.;english word ngsl-501-1000
+recent — Check the recent commits.;недавний — Посмотри последние коммиты.;english word ngsl-501-1000
+relate — This bug relates to the login.;относиться, быть связанным — Этот баг связан со входом.;english word ngsl-501-1000
+campaign — The marketing campaign starts Monday.;кампания — Маркетинговая кампания стартует в понедельник.;english word ngsl-501-1000
+opinion — In my opinion, it's too complex.;мнение — По-моему, это слишком сложно.;english word ngsl-501-1000
+park — Let's park this question.;парк, отложить (вопрос) — Давайте отложим этот вопрос.;english word ngsl-501-1000
+represent — This object represents a user.;представлять — Этот объект представляет пользователя.;english word ngsl-501-1000
+inside — The logic is inside the service.;внутри — Логика внутри сервиса.;english word ngsl-501-1000 test-wrong
+contain — The array contains ten items.;содержать — Массив содержит десять элементов.;english word ngsl-501-1000
+notice — Did you notice the error?;замечать, уведомление — Ты заметил ошибку?;english word ngsl-501-1000
+wonder — I wonder why it fails.;интересоваться (I wonder — интересно) — Интересно, почему это падает.;english word ngsl-501-1000
+myself — I wrote it myself.;сам, себя — Я написал это сам.;english word ngsl-501-1000
+plant — Water the plant.;растение, завод — Полей растение.;english word ngsl-501-1000
+press — Press Enter.;нажимать, пресса — Нажми Enter.;english word ngsl-501-1000
+whatever — Whatever works for you.;что угодно, как угодно — Как тебе удобнее.;english word ngsl-501-1000
+necessary — Is it necessary?;необходимый — Это необходимо?;english word ngsl-501-1000
+growth — The company is in a growth phase.;рост — Компания в фазе роста.;english word ngsl-501-1000
+evening — Let's talk in the evening.;вечер — Давай поговорим вечером.;english word ngsl-501-1000
+influence — It influences the design.;влияние, влиять — Это влияет на дизайн.;english word ngsl-501-1000
+various — We tried various tools.;различный — Мы пробовали разные инструменты.;english word ngsl-501-1000
+thus — It's cached, thus faster.;таким образом, поэтому — Это закэшировано, поэтому быстрее.;english word ngsl-501-1000
+attempt — The first attempt failed.;попытка — Первая попытка не удалась.;english word ngsl-501-1000
+average — The average load time is 2 seconds.;средний — Среднее время загрузки 2 секунды.;english word ngsl-501-1000
+stock — The item is out of stock.;запас, склад, акции — Товара нет на складе.;english word ngsl-501-1000
+management — Management approved the plan.;руководство, управление — Руководство одобрило план.;english word ngsl-501-1000
+establish — We established a code style.;установить, создать — Мы установили стиль кода.;english word ngsl-501-1000
+indeed — It is indeed a bug.;действительно — Это действительно баг.;english word ngsl-501-1000
+economy — The economy is slowing down.;экономика — Экономика замедляется.;english word ngsl-501-1000 test-wrong
+fit — Does it fit your needs?;подходить, вписываться — Это подходит под ваши нужды?;english word ngsl-501-1000
+yesterday — I deployed it yesterday.;вчера — Я задеплоил это вчера.;english word ngsl-501-1000
+behavior — This is expected behavior.;поведение — Это ожидаемое поведение.;english word ngsl-501-1000
+addition — In addition, we added tests.;дополнение (in addition — кроме того) — Кроме того, мы добавили тесты.;english word ngsl-501-1000
+determine — We need to determine the cause.;определять — Нужно определить причину.;english word ngsl-501-1000
+population — The city's population is one million.;население — Население города — миллион.;english word ngsl-501-1000
+environment — Use the test environment.;окружение, среда — Используй тестовое окружение.;english word ngsl-501-1000
+production — It broke in production.;продакшн, производство — Это сломалось в проде.;english word ngsl-501-1000
+enter — Enter your email.;вводить, входить — Введи свою почту.;english word ngsl-501-1000
+occur — The error occurs on login.;происходить, возникать — Ошибка возникает при входе.;english word ngsl-501-1000
+significant — It's a significant improvement.;значительный — Это значительное улучшение.;english word ngsl-501-1000
+direct — I report directly to the CTO.;прямой, направлять — Я подчиняюсь напрямую CTO.;english word ngsl-501-1000
+clearly — Please explain it clearly.;ясно, явно — Пожалуйста, объясни понятно.;english word ngsl-501-1000
+lack — There's a lack of documentation.;нехватка, не хватать — Не хватает документации.;english word ngsl-501-1000
+review — Can you review my PR?;ревью, проверять — Можешь проверить мой PR?;english word ngsl-501-1000
+depend — It depends on the task.;зависеть (depend on) — Это зависит от задачи.;english word ngsl-501-1000
+recognize — The app recognizes the user.;узнавать, распознавать — Приложение узнаёт пользователя.;english word ngsl-501-1000
+purpose — What's the purpose of this service?;цель, назначение — Какое назначение у этого сервиса?;english word ngsl-501-1000
+department — I work in the IT department.;отдел — Я работаю в IT-отделе.;english word ngsl-501-1000
+gain — I gained a lot of experience.;получать, приобретать — Я получил много опыта.;english word ngsl-501-1000
+argue — Let's not argue about tabs.;спорить, доказывать — Давай не спорить про табы.;english word ngsl-501-1000
+board — Move the ticket on the board.;доска, правление — Перенеси тикет на доске.;english word ngsl-501-1000 test-wrong
+holiday — I'm on holiday next week.;отпуск, праздник — На следующей неделе я в отпуске.;english word ngsl-501-1000
+mark — Mark the task as done.;отмечать, отметка — Отметь задачу как выполненную.;english word ngsl-501-1000
+church — There's a church near my house.;церковь — Рядом с моим домом церковь.;english word ngsl-501-1000
+machine — It works on my machine.;машина, компьютер — На моём компьютере работает.;english word ngsl-501-1000
+achieve — What did you achieve last year?;достигать — Чего ты достиг в прошлом году?;english word ngsl-501-1000
+prove — The tests prove it works.;доказывать — Тесты доказывают, что это работает.;english word ngsl-501-1000
+stuff — I have a lot of stuff to do.;вещи, дела (разг.) — У меня куча дел.;english word ngsl-501-1000 test-wrong
+wide — The table is too wide.;широкий — Таблица слишком широкая.;english word ngsl-501-1000
+anyone — Does anyone have questions?;кто-нибудь, любой — У кого-нибудь есть вопросы?;english word ngsl-501-1000 test-wrong
+election — The election is in May.;выборы — Выборы в мае.;english word ngsl-501-1000
+below — See the details below.;ниже, под — Подробности ниже.;english word ngsl-501-1000
+challenge — The biggest challenge was performance.;трудность, вызов — Главной трудностью была производительность.;english word ngsl-501-1000
+nearly — It's nearly done.;почти — Почти готово.;english word ngsl-501-1000
+statement — Add an if statement.;оператор (в коде), заявление — Добавь оператор if.;english word ngsl-501-1000
+despite — It works despite the warnings.;несмотря на — Работает, несмотря на предупреждения.;english word ngsl-501-1000
+introduce — Let me introduce myself.;представлять, вводить — Позвольте представиться.;english word ngsl-501-1000
+advantage — The main advantage is speed.;преимущество — Главное преимущество — скорость.;english word ngsl-501-1000
+ready — I'm ready to start.;готовый — Я готов начать.;english word ngsl-501-1000
+strike — It struck me as odd.;ударять, забастовка, поразить — Мне это показалось странным.;english word ngsl-501-1000
+seek — We are seeking a frontend developer.;искать (книжн.) — Мы ищем фронтенд-разработчика.;english word ngsl-501-1000 test-wrong
+ability — The ability to work in a team.;способность, умение — Умение работать в команде.;english word ngsl-501-1000
+unit — I wrote unit tests.;единица, модуль (unit test — юнит-тест) — Я написал юнит-тесты.;english word ngsl-501-1000
+agreement — We signed an agreement.;соглашение, договор — Мы подписали договор.;english word ngsl-501-1000
+solution — I found a solution.;решение (задачи) — Я нашёл решение.;english word ngsl-501-1000
+capital — Bishkek is the capital of Kyrgyzstan.;столица, капитал, заглавная (буква) — Бишкек — столица Кыргызстана.;english word ngsl-501-1000
+aim — Our aim is to cut load time.;цель, стремиться — Наша цель — сократить время загрузки.;english word ngsl-501-1000
+target — Our target is under one second.;цель, целевой — Наша цель — меньше секунды.;english word ngsl-501-1000
+degree — I have a degree in computer science.;степень, диплом, градус — У меня диплом по информатике.;english word ngsl-501-1000
+pull — Pull the latest changes.;тянуть (pull request — запрос на слияние) — Подтяни последние изменения.;english word ngsl-501-1000
+access — I don't have access to the repo.;доступ — У меня нет доступа к репозиторию.;english word ngsl-501-1000
+movement — Drag-and-drop movement is smooth.;движение — Перетаскивание работает плавно.;english word ngsl-501-1000
+treat — Treat warnings as errors.;обращаться, относиться, лечить — Считай предупреждения ошибками.;english word ngsl-501-1000
+identify — We identified the problem.;выявлять, определять — Мы выявили проблему.;english word ngsl-501-1000
+shall — Shall we start?;ли (предложение: shall we — давайте?) — Начнём?;english word ngsl-501-1000
+modern — It's a modern stack.;современный — Это современный стек.;english word ngsl-501-1000
+pressure — I can work under pressure.;давление — Я умею работать под давлением.;english word ngsl-501-1000
+treatment — The treatment helped.;лечение, обращение — Лечение помогло.;english word ngsl-501-1000
+conference — I watched talks from an Angular conference.;конференция — Я смотрел доклады с конференции по Angular.;english word ngsl-501-1000
+yourself — Tell me about yourself.;себя, сам (ты) — Расскажите о себе.;english word ngsl-501-1000
+supply — We supply data to partners.;поставлять, запас — Мы поставляем данные партнёрам.;english word ngsl-501-1000
+worth — It's worth trying.;стоящий (worth it — оно того стоит) — Стоит попробовать.;english word ngsl-501-1000
+express — I can't express it in English yet.;выражать, экспресс — Я пока не могу выразить это по-английски.;english word ngsl-501-1000
+indicate — The red icon indicates an error.;указывать, показывать — Красная иконка указывает на ошибку.;english word ngsl-501-1000
+attend — I attended the meeting.;посещать, присутствовать — Я был на встрече.;english word ngsl-501-1000
+investment — It's a good investment of time.;вложение, инвестиция — Это хорошее вложение времени.;english word ngsl-501-1000
+score — My test score is 75.;счёт, баллы — Мой результат теста — 75 баллов.;english word ngsl-501-1000
+organize — I organized the code by feature.;организовывать — Я организовал код по фичам.;english word ngsl-501-1000
+trip — I'm on a business trip.;поездка — Я в командировке.;english word ngsl-501-1000
+beyond — It's beyond the scope of this task.;за пределами, сверх — Это за рамками задачи.;english word ngsl-501-1000
+trouble — I had trouble with the setup.;проблема, трудность — У меня были проблемы с настройкой.;english word ngsl-501-1000
+relation — There's no relation between these bugs.;связь, отношение — Между этими багами нет связи.;english word ngsl-501-1000
+suffer — Performance suffers on old phones.;страдать — На старых телефонах страдает производительность.;english word ngsl-501-1000
+except — Everything works except the export.;кроме — Всё работает, кроме экспорта.;english word ngsl-501-1000
+tend — Users tend to skip this step.;иметь склонность (tend to — обычно) — Пользователи обычно пропускают этот шаг.;english word ngsl-501-1000
+advance — Let me know in advance.;продвигаться (in advance — заранее) — Сообщи заранее.;english word ngsl-501-1000
+network — Check the network tab.;сеть — Посмотри вкладку Network.;english word ngsl-501-1000
+generally — Generally, I prefer simple code.;обычно, в целом — В целом я предпочитаю простой код.;english word ngsl-501-1000
+operation — This operation takes time.;операция, работа — Эта операция занимает время.;english word ngsl-501-1000
+avoid — Avoid using any.;избегать — Избегай any.;english word ngsl-501-1000
+throw — The function throws an error.;бросать, выбрасывать (ошибку) — Функция выбрасывает ошибку.;english word ngsl-501-1000
+goal — What's your goal for this year?;цель — Какая у тебя цель на этот год?;english word ngsl-501-1000
+associate — Associate the user with a team.;связывать, ассоциировать — Свяжи пользователя с командой.;english word ngsl-501-1000
+huge — It's a huge project.;огромный — Это огромный проект.;english word ngsl-501-1000
+instance — Create a new instance of the class.;экземпляр, случай (for instance — например) — Создай новый экземпляр класса.;english word ngsl-501-1000
+refer — This variable refers to the user.;ссылаться, относиться — Эта переменная ссылается на пользователя.;english word ngsl-501-1000
+push — Push your changes.;толкать, пушить — Запушь изменения.;english word ngsl-501-1000
+quarter — Our goals for this quarter.;квартал, четверть — Наши цели на этот квартал.;english word ngsl-501-1000
+assume — I assume the API is stable.;предполагать — Я предполагаю, что API стабилен.;english word ngsl-501-1000
+successful — The release was successful.;успешный — Релиз прошёл успешно.;english word ngsl-501-1000
+doubt — I doubt it will work.;сомневаться, сомнение — Сомневаюсь, что это сработает.;english word ngsl-501-1000
+competition — There's strong competition for this role.;конкуренция, соревнование — На эту роль сильная конкуренция.;english word ngsl-501-1000
+propose — I propose a different approach.;предлагать — Предлагаю другой подход.;english word ngsl-501-1000
+reference — Can you give me a reference?;ссылка, рекомендация — Можешь дать мне рекомендацию?;english word ngsl-501-1000
+pattern — We use the facade pattern.;шаблон, паттерн — Мы используем паттерн фасад.;english word ngsl-501-1000
+application — I sent my application.;приложение, заявка — Я отправил заявку.;english word ngsl-501-1000
+obviously — Obviously, we need tests.;очевидно — Очевидно, нам нужны тесты.;english word ngsl-501-1000
+unclear — The requirements are unclear.;неясный — Требования неясные.;english word ngsl-501-1000 test-wrong
+bill — Pay the bill.;счёт (к оплате), законопроект — Оплати счёт.;english word ngsl-501-1000
+separate — Move it to a separate component.;отдельный, разделять — Вынеси это в отдельный компонент.;english word ngsl-501-1000
+anyway — Anyway, let's move on.;в любом случае, так или иначе — В любом случае, идём дальше.;english word ngsl-501-1000
+throughout — We use it throughout the app.;повсюду, на протяжении — Мы используем это по всему приложению.;english word ngsl-501-1000
+profit — The company made a profit.;прибыль — Компания получила прибыль.;english word ngsl-501-1000
+disease — It's a rare disease.;болезнь — Это редкая болезнь.;english word ngsl-501-1000
+basis — We deploy on a weekly basis.;основа (on a weekly basis — еженедельно) — Мы деплоим еженедельно.;english word ngsl-501-1000
+basic — I know the basics of RxJS.;базовый, основной — Я знаю основы RxJS.;english word ngsl-501-1000
+encourage — My lead encouraged me to speak.;поощрять, побуждать — Лид поддержал меня, чтобы я выступил.;english word ngsl-501-1000
+operate — The service operates 24/7.;работать, управлять — Сервис работает круглосуточно.;english word ngsl-501-1000
+reflect — The UI reflects the state.;отражать — Интерфейс отражает состояние.;english word ngsl-501-1000
+exercise — Do the exercise.;упражнение — Сделай упражнение.;english word ngsl-501-1000
+useful — This tool is very useful.;полезный — Этот инструмент очень полезен.;english word ngsl-501-1000
+income — Their main income is ads.;доход — Их основной доход — реклама.;english word ngsl-501-1000
+property — Add a property to the object.;свойство, собственность — Добавь свойство в объект.;english word ngsl-501-1000
+previous — Go to the previous page.;предыдущий — Перейди на предыдущую страницу.;english word ngsl-501-1000
+earn — The app earns money from ads.;зарабатывать — Приложение зарабатывает на рекламе.;english word ngsl-501-1000
+post — I'll post it in the channel.;публиковать, пост, почта — Я опубликую это в канале.;english word ngsl-501-1000
+define — Define the interface first.;определять, задавать — Сначала определи интерфейс.;english word ngsl-501-1000
+conclusion — In conclusion, it's worth it.;вывод, заключение — В итоге оно того стоит.;english word ngsl-501-1000
+perform — The app performs well.;выполнять, работать (о скорости) — Приложение работает быстро.;english word ngsl-501-1000
+maintain — I maintain an old project.;поддерживать, сопровождать — Я поддерживаю старый проект.;english word ngsl-501-1000
+discover — We discovered a memory leak.;обнаруживать — Мы обнаружили утечку памяти.;english word ngsl-501-1000
+prefer — I prefer TypeScript.;предпочитать — Я предпочитаю TypeScript.;english word ngsl-501-1000
+extend — This class extends the base class.;расширять, продлевать — Этот класс расширяет базовый.;english word ngsl-501-1000
+possibility — Is there a possibility of remote work?;возможность — Есть ли возможность удалённой работы?;english word ngsl-501-1000
+direction — We're moving in the right direction.;направление — Мы движемся в правильном направлении.;english word ngsl-501-1000
+facility — The office has good facilities.;удобства, помещение — В офисе хорошие условия.;english word ngsl-501-1000
+variety — We use a variety of tools.;разнообразие — Мы используем разные инструменты.;english word ngsl-501-1000
+screen — Share your screen, please.;экран — Покажи экран, пожалуйста.;english word ngsl-501-1000
+completely — I completely agree.;полностью — Я полностью согласен.;english word ngsl-501-1000
+responsibility — Testing is my responsibility.;ответственность, обязанность — Тестирование — моя обязанность.;english word ngsl-501-1000
+nor — Neither the UI nor the API works.;ни (neither... nor — ни... ни) — Не работает ни интерфейс, ни API.;english word ngsl-501-1000
+agency — I worked at a web agency.;агентство — Я работал в веб-агентстве.;english word ngsl-501-1000
+ahead — Go ahead.;вперёд, впереди (go ahead — давай) — Давай, начинай.;english word ngsl-501-1000
+cross — It works across browsers.;пересекать, крест (cross-browser — кроссбраузерный) — Это работает во всех браузерах.;english word ngsl-501-1000
+proposal — I sent a proposal to the client.;предложение (документ) — Я отправил предложение клиенту.;english word ngsl-501-1000
+pound — It costs ten pounds.;фунт — Это стоит десять фунтов.;english word ngsl-501-1000
+magazine — I read a tech magazine.;журнал — Я читаю технический журнал.;english word ngsl-501-1000 test-wrong
+shape — The data has the wrong shape.;форма, структура — У данных неправильная структура.;english word ngsl-501-1000
+sea — I'd like to live by the sea.;море — Я бы хотел жить у моря.;english word ngsl-501-1000 test-wrong
+immediately — Fix it immediately.;немедленно — Исправь немедленно.;english word ngsl-501-1000
+replace — Replace the old library.;заменять — Замени старую библиотеку.;english word ngsl-501-1000 test-wrong
+herself — She did it herself.;сама, себя (она) — Она сделала это сама.;english word ngsl-501-1000
+suddenly — The server suddenly stopped.;внезапно — Сервер внезапно остановился.;english word ngsl-501-1000
+generation — The new generation of tools.;поколение, генерация — Новое поколение инструментов.;english word ngsl-501-1000
+estimate — Can you estimate the task?;оценивать, оценка — Можешь оценить задачу?;english word ngsl-501-1000

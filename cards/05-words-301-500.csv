@@ -1,0 +1,71 @@
+#separator:Semicolon
+#html:false
+#columns:Front;Back;Tags
+#tags column:3
+already — I've already fixed it.;уже — Я уже это исправил.;english word ngsl-301-500 test-wrong
+concern — My main concern is performance.;беспокойство, касаться — Меня больше всего беспокоит производительность.;english word ngsl-301-500
+almost — The feature is almost ready.;почти — Фича почти готова.;english word ngsl-301-500 test-wrong
+stand — I can't stand long meetings.;стоять, терпеть (can't stand — не выношу) — Терпеть не могу долгие встречи.;english word ngsl-301-500
+whole — I rewrote the whole module.;весь, целый — Я переписал весь модуль.;english word ngsl-301-500
+rate — The error rate went down.;уровень, доля, ставка — Доля ошибок снизилась.;english word ngsl-301-500
+expect — I expect it to be fast.;ожидать — Я ожидаю, что это будет быстро.;english word ngsl-301-500
+ever — Have you ever used NgRx?;когда-либо — Ты когда-нибудь использовал NgRx?;english word ngsl-301-500 test-wrong
+anything — Is there anything else?;что-нибудь, что угодно — Есть что-нибудь ещё?;english word ngsl-301-500
+cause — What caused the bug?;причина, вызывать — Что вызвало баг?;english word ngsl-301-500
+allow — The API allows only GET requests.;позволять, разрешать — API разрешает только GET-запросы.;english word ngsl-301-500
+base — It's based on Angular.;основа, база (based on — основан на) — Это основано на Angular.;english word ngsl-301-500
+suggest — I suggest we split the task.;предлагать — Предлагаю разделить задачу.;english word ngsl-301-500
+past — In the past, we used AngularJS.;прошлое, прошлый, мимо — Раньше мы использовали AngularJS.;english word ngsl-301-500 test-wrong
+grow — Our team grew to ten people.;расти — Наша команда выросла до десяти человек.;english word ngsl-301-500
+matter — It doesn't matter.;иметь значение, дело — Это не важно.;english word ngsl-301-500 test-wrong
+value — The input value is empty.;значение, ценность — Значение поля пустое.;english word ngsl-301-500
+force — Don't force a push to main.;сила, заставлять — Не делай force push в main.;english word ngsl-301-500
+several — I tried several approaches.;несколько — Я попробовал несколько подходов.;english word ngsl-301-500
+figure — I figured out the problem.;цифра, фигура (figure out — разобраться) — Я разобрался в проблеме.;english word ngsl-301-500
+letter — Send a cover letter.;письмо, буква — Отправь сопроводительное письмо.;english word ngsl-301-500 test-wrong
+decide — We decided to use signals.;решать — Мы решили использовать сигналы.;english word ngsl-301-500
+subject — What's the subject of the email?;тема, предмет — Какая тема у письма?;english word ngsl-301-500 test-wrong
+either — Either option works for me.;любой из двух, тоже (в отрицании) — Мне подходит любой вариант.;english word ngsl-301-500
+ago — I joined the team two years ago.;назад (о времени) — Я пришёл в команду два года назад.;english word ngsl-301-500 test-wrong
+per — We deploy twice per week.;в, за, на (каждый) — Мы деплоим два раза в неделю.;english word ngsl-301-500 test-wrong
+remain — Two tasks remain.;оставаться — Осталось две задачи.;english word ngsl-301-500
+among — Angular is popular among big companies.;среди — Angular популярен среди крупных компаний.;english word ngsl-301-500
+involve — The task involves a lot of testing.;включать, вовлекать — Задача включает много тестирования.;english word ngsl-301-500
+reach — We reached 1 million users.;достигать, связаться — Мы достигли миллиона пользователей.;english word ngsl-301-500 test-wrong
+across — The button is used across the app.;по всему, через — Кнопка используется по всему приложению.;english word ngsl-301-500
+along — Let's go along with this plan.;вдоль, вместе (go along with — согласиться) — Давайте согласимся с этим планом.;english word ngsl-301-500
+receive — Did you receive my message?;получать — Ты получил моё сообщение?;english word ngsl-301-500
+policy — We have a strict code review policy.;правило, политика — У нас строгие правила код-ревью.;english word ngsl-301-500
+further — Let's discuss it further tomorrow.;дальше, подробнее — Давайте обсудим подробнее завтра.;english word ngsl-301-500
+general — In general, it works well.;общий (in general — в целом) — В целом это работает хорошо.;english word ngsl-301-500
+appear — An error appears on the screen.;появляться, казаться — На экране появляется ошибка.;english word ngsl-301-500
+toward — We're working toward a new release.;к, в сторону — Мы движемся к новому релизу.;english word ngsl-301-500
+sense — That makes sense.;смысл, чувство — Это имеет смысл.;english word ngsl-301-500
+perhaps — Perhaps we should ask the backend team.;возможно — Возможно, стоит спросить бэкенд.;english word ngsl-301-500
+pass — All tests passed.;проходить, передавать — Все тесты прошли.;english word ngsl-301-500
+produce — The build produces two files.;производить, создавать — Сборка создаёт два файла.;english word ngsl-301-500
+cover — Tests cover 80% of the code.;покрывать, обложка — Тесты покрывают 80% кода.;english word ngsl-301-500 test-wrong
+account — Log in to your account.;аккаунт, счёт — Войди в свой аккаунт.;english word ngsl-301-500 test-wrong
+major — It's a major release.;крупный, главный — Это крупный релиз.;english word ngsl-301-500 test-wrong
+above — See the example above.;выше, над — Смотри пример выше.;english word ngsl-301-500
+event — Handle the click event.;событие — Обработай событие клика.;english word ngsl-301-500
+condition — Add a condition to the if.;условие, состояние — Добавь условие в if.;english word ngsl-301-500
+carry — Can you carry on with this task?;нести (carry on — продолжать) — Можешь продолжить эту задачу?;english word ngsl-301-500
+decision — It was a team decision.;решение — Это было решение команды.;english word ngsl-301-500
+certain — I'm certain it's a cache issue.;уверенный, определённый — Я уверен, что это проблема с кэшем.;english word ngsl-301-500
+forward — I'll forward you the email.;вперёд, переслать — Я перешлю тебе письмо.;english word ngsl-301-500
+die — The server died at night.;умирать, падать (о сервере) — Сервер упал ночью.;english word ngsl-301-500
+especially — It's slow, especially on mobile.;особенно — Это медленно, особенно на мобильных.;english word ngsl-301-500
+rise — Traffic rose by 20%.;расти, подниматься — Трафик вырос на 20%.;english word ngsl-301-500
+else — Anything else?;ещё, иначе (or else — а то) — Что-нибудь ещё?;english word ngsl-301-500 test-wrong
+particular — Is there a particular reason?;конкретный, особый — Есть какая-то конкретная причина?;english word ngsl-301-500
+difficult — It was a difficult bug.;трудный — Это был трудный баг.;english word ngsl-301-500
+themselves — Users can fix it themselves.;сами, себя (они) — Пользователи могут исправить это сами.;english word ngsl-301-500
+practice — It's a good practice.;практика, тренироваться — Это хорошая практика.;english word ngsl-301-500
+raise — I want to raise one issue.;поднимать (вопрос), повышать — Хочу поднять один вопрос.;english word ngsl-301-500
+customer — The customer reported a bug.;клиент — Клиент сообщил о баге.;english word ngsl-301-500 test-wrong
+front — Put it in front of the list.;перед (in front of — перед) — Поставь это перед списком.;english word ngsl-301-500
+site — The site is down.;сайт, место — Сайт не работает.;english word ngsl-301-500
+approach — I like this approach.;подход — Мне нравится этот подход.;english word ngsl-301-500
+land — The feature landed in production.;земля, приземляться, попасть (в прод) — Фича попала в прод.;english word ngsl-301-500
+sign — Sign in with Google.;знак, подписывать (sign in — войти) — Войди через Google.;english word ngsl-301-500
